@@ -1,0 +1,38 @@
+.confirm-dialog {
+    max-width: 400px;
+    text-align: center;
+}
+
+.confirm-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, #DC2626 0%, #F87171 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    color: white;
+}
+
+.confirm-dialog h2 {
+    margin: 0 0 0.5rem;
+    color: var(--text-primary);
+    font-size: 1.5rem;
+}
+
+.confirm-dialog p {
+    margin: 0 0 2rem;
+    color: var(--text-secondary);
+}
+
+.confirm-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.confirm-actions button {
+    min-width: 120px;
+}

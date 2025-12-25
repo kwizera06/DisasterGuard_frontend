@@ -1,0 +1,152 @@
+/* Register Page Additional Styles */
+@import './Login.css';
+
+.register-container {
+    max-width: 1200px;
+}
+
+/* Progress Steps */
+.progress-steps {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-xl);
+}
+
+.progress-step {
+    flex: 1;
+    text-align: center;
+    opacity: 0.5;
+    transition: opacity var(--transition-base);
+}
+
+.progress-step.active {
+    opacity: 1;
+}
+
+.step-number {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0 auto var(--spacing-sm);
+    transition: all var(--transition-base);
+}
+
+.progress-step.active .step-number {
+    background: white;
+    color: var(--primary);
+    transform: scale(1.1);
+}
+
+.step-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+/* Role Selection */
+.role-selection {
+    margin-bottom: var(--spacing-md);
+}
+
+.role-card {
+    border: 2px solid #E2E8F0;
+    border-radius: 12px;
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-sm);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.role-card:hover {
+    border-color: var(--primary);
+    background: #FEF2F2;
+}
+
+.role-card.selected {
+    border-color: var(--primary);
+    background: #FEE2E2;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.15);
+}
+
+.role-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.role-header input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.role-label {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--dark);
+}
+
+.role-description {
+    color: var(--gray);
+    font-size: 0.95rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Form Actions */
+.form-actions {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-md);
+}
+
+.form-actions .btn-full {
+    grid-column: span 2;
+}
+
+.form-actions>button:first-child:not(.btn-full) {
+    grid-column: 1;
+}
+
+.form-actions>button:last-child:not(:only-child) {
+    grid-column: 2;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+    .progress-steps {
+        gap: var(--spacing-sm);
+    }
+
+    .step-number {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
+    }
+
+    .step-label {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .progress-steps {
+        display: none;
+    }
+
+    .form-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions .btn {
+        grid-column: 1 !important;
+    }
+}
